@@ -10,8 +10,8 @@ project:
   toc:
     - file: content/apropos.md
     - file: content/portfolio.md
-    - file: content/rapport_projet_mathias_steiger(1).ipynb
-    - file: content/projet_loyers_berne(5).ipynb
+    - file: content/rapport_final.md
+    - file: content/mon_projet.ipynb
     
 site:
   template: book-theme
