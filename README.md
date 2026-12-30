@@ -10,7 +10,7 @@ L’objectif est simple : vous permettre de créer rapidement un site web conten
 │   ├── apropos.md
 │   ├── portfolio.md
 │   ├── project.ipynb
-│   ├── rapport_final.md
+│   ├── rapport_final.ipynb
 │   └── img
 │      └── ma_photo.png
 ```
